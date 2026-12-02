@@ -2,6 +2,8 @@
 
 [![GitHub Marketplace](https://img.shields.io/badge/GitHub_Marketplace-SpecGate_v1.2.0-1f883d?logo=github)](https://github.com/marketplace/actions/specgate-openapi-json-schema-breaking-change-gate-semver-calculator)
 [![SpecGate MCP connector](https://glama.ai/mcp/connectors/dev.workers.profalexandrezamboni.specgate/spec-gate/badges/score.svg)](https://glama.ai/mcp/connectors/dev.workers.profalexandrezamboni.specgate/spec-gate)
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/profalexandrezamboni-ui/specgate-action)
+[![TensorBlock MCP Index](https://img.shields.io/badge/TensorBlock_MCP_Index-Listed-2563eb)](https://www.tensorblock.co/mcp/servers/github-profalexandrezamboni-ui-specgate-action-08a234f1)
 [![Live Playground & Cloud Gate](https://img.shields.io/badge/Live_Playground-SpecGate_Edge-blue)](https://specgate.profalexandrezamboni.workers.dev/?demo=specgate&utm_source=github_marketplace)
 [![SpecGate Live Status Badge](https://specgate.profalexandrezamboni.workers.dev/api/v1/badge.svg?verdict=PASS&bump=MINOR)](https://specgate.profalexandrezamboni.workers.dev/?demo=specgate&utm_source=github_repo)
 
@@ -12,6 +14,8 @@
 - **Zero-Click Live Auto-Demo (Runs Instantly in Browser):** https://specgate.profalexandrezamboni.workers.dev/?demo=specgate&utm_source=github_repo
 - **Official GitHub Marketplace Listing (`v1.2.0`, MIT):** https://github.com/marketplace/actions/specgate-openapi-json-schema-breaking-change-gate-semver-calculator
 - **Glama Verified Remote MCP Directory (`/mcp`):** https://glama.ai/mcp/connectors/dev.workers.profalexandrezamboni.specgate/spec-gate
+- **Listed on mcpservers.org Directory:** https://mcpservers.org/servers/profalexandrezamboni-ui/specgate-action
+- **Listed on TensorBlock MCP Index:** https://www.tensorblock.co/mcp/servers/github-profalexandrezamboni-ui-specgate-action-08a234f1
 - **Free Zero-Login Remote MCP Server for Cursor, Claude Code & VS Code (`/mcp`):** https://specgate.profalexandrezamboni.workers.dev/integrations/mcp-server-cursor-claude-code?utm_source=github_repo
 - **Native OASIS SARIF v2.1.0 Export for GitHub Code Scanning (`upload-sarif@v3`):** https://specgate.profalexandrezamboni.workers.dev/integrations/github-code-scanning-sarif-ci-gate?utm_source=github_repo
 - **Java & Spring Boot (`springdoc-openapi`) Zero-DB CI Gate (`v1.2.0`):** https://specgate.profalexandrezamboni.workers.dev/integrations/spring-boot-springdoc-openapi-ci-gate?utm_source=github_repo
