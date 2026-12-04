@@ -4,6 +4,8 @@
 [![SpecGate MCP connector](https://glama.ai/mcp/connectors/dev.workers.profalexandrezamboni.specgate/spec-gate/badges/score.svg)](https://glama.ai/mcp/connectors/dev.workers.profalexandrezamboni.specgate/spec-gate)
 [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/profalexandrezamboni-ui/specgate-action)
 [![TensorBlock MCP Index](https://img.shields.io/badge/TensorBlock_MCP_Index-Listed-2563eb)](https://www.tensorblock.co/mcp/servers/github-profalexandrezamboni-ui-specgate-action-08a234f1)
+[![Listed on mcpHQ](https://img.shields.io/badge/Listed%20on-mcpHQ-8A2BE2)](https://mcphq.org/servers/specgate/)
+[![Listed in Awesome MCP Servers](https://sagargupta.online/awesome-mcp-servers/badge.svg)](https://sagargupta.online/awesome-mcp-servers/?q=SpecGate)
 [![Live Playground & Cloud Gate](https://img.shields.io/badge/Live_Playground-SpecGate_Edge-blue)](https://specgate.profalexandrezamboni.workers.dev/?demo=specgate&utm_source=github_marketplace)
 [![SpecGate Live Status Badge](https://specgate.profalexandrezamboni.workers.dev/api/v1/badge.svg?verdict=PASS&bump=MINOR)](https://specgate.profalexandrezamboni.workers.dev/?demo=specgate&utm_source=github_repo)
 
