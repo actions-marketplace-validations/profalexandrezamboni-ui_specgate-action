@@ -6,6 +6,7 @@
 [![TensorBlock MCP Index](https://img.shields.io/badge/TensorBlock_MCP_Index-Listed-2563eb)](https://www.tensorblock.co/mcp/servers/github-profalexandrezamboni-ui-specgate-action-08a234f1)
 [![Listed on mcpHQ](https://img.shields.io/badge/Listed%20on-mcpHQ-8A2BE2)](https://mcphq.org/servers/specgate/)
 [![Listed in Awesome MCP Servers](https://sagargupta.online/awesome-mcp-servers/badge.svg)](https://sagargupta.online/awesome-mcp-servers/?q=SpecGate)
+[![Listed on MobinX Awesome MCP](https://img.shields.io/badge/MobinX_Awesome_MCP-Listed-10b981)](https://github.com/MobinX/awesome-mcp-list#developer-tools)
 [![Live Playground & Cloud Gate](https://img.shields.io/badge/Live_Playground-SpecGate_Edge-blue)](https://specgate.profalexandrezamboni.workers.dev/?demo=specgate&utm_source=github_marketplace)
 [![SpecGate Live Status Badge](https://specgate.profalexandrezamboni.workers.dev/api/v1/badge.svg?verdict=PASS&bump=MINOR)](https://specgate.profalexandrezamboni.workers.dev/?demo=specgate&utm_source=github_repo)
 
@@ -18,6 +19,9 @@
 - **Glama Verified Remote MCP Directory (`/mcp`):** https://glama.ai/mcp/connectors/dev.workers.profalexandrezamboni.specgate/spec-gate
 - **Listed on mcpservers.org Directory:** https://mcpservers.org/servers/profalexandrezamboni-ui/specgate-action
 - **Listed on TensorBlock MCP Index:** https://www.tensorblock.co/mcp/servers/github-profalexandrezamboni-ui-specgate-action-08a234f1
+- **Listed on mcpHQ Directory:** https://mcphq.org/servers/specgate/
+- **Listed on Sagargupta16 Awesome MCP Directory:** https://sagargupta.online/awesome-mcp-servers/?q=SpecGate
+- **Listed on MobinX Awesome MCP List:** https://github.com/MobinX/awesome-mcp-list#developer-tools
 - **Free Zero-Login Remote MCP Server for Cursor, Claude Code & VS Code (`/mcp`):** https://specgate.profalexandrezamboni.workers.dev/integrations/mcp-server-cursor-claude-code?utm_source=github_repo
 - **Native OASIS SARIF v2.1.0 Export for GitHub Code Scanning (`upload-sarif@v3`):** https://specgate.profalexandrezamboni.workers.dev/integrations/github-code-scanning-sarif-ci-gate?utm_source=github_repo
 - **Java & Spring Boot (`springdoc-openapi`) Zero-DB CI Gate (`v1.2.0`):** https://specgate.profalexandrezamboni.workers.dev/integrations/spring-boot-springdoc-openapi-ci-gate?utm_source=github_repo
@@ -39,6 +43,10 @@
 ```bash
 claude mcp add --transport http specgate https://specgate.profalexandrezamboni.workers.dev/mcp
 ```
+
+## Glama MCP Listing & Online Inspector
+
+Browse the 3 deterministic tools (`specgate_openapi_diff`, `spfguard_analyze_spf`, `a11yratchet_evaluate_audit`), verify our quality score (`A`), and test the connector online before installing via the [Glama SpecGate Connector listing](https://glama.ai/mcp/connectors/dev.workers.profalexandrezamboni.specgate/spec-gate) or [MCP Inspector](https://glama.ai/mcp/inspector).
 
 ## Direct Engineering Comparison
 
