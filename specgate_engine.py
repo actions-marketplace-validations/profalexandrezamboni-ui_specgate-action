@@ -572,11 +572,11 @@ class SpecGateEngine:
                     "name": rule_id.replace("-", ""),
                     "shortDescription": {"text": f"SpecGate Breaking API Contract Rule ({rule_id})"},
                     "fullDescription": {
-                        "text": "Backward-incompatible OpenAPI 3.x / JSON Schema contract mutation requiring MAJOR SemVer bump or explicit reviewer sign-off."
+                        "text": "Backward-incompatible OpenAPI 3.x / JSON Schema contract mutation requiring MAJOR SemVer bump."
                     },
                     "defaultConfiguration": {"level": "error"},
                     "helpUri": "https://specgate.profalexandrezamboni.workers.dev/integrations/github-code-scanning-sarif-ci-gate",
-                    "properties": {"tags": ["api-contract", "openapi", "breaking-change", "soc2-cc8.1"]},
+                    "properties": {"tags": ["api-contract", "openapi", "breaking-change", "semver"]},
                 }
             results.append(
                 {
