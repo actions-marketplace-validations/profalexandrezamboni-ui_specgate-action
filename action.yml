@@ -1,5 +1,5 @@
 name: "SpecGate — OpenAPI & JSON Schema Breaking-Change Gate & SemVer Calculator"
-description: "Deterministic breaking-change detector, SemVer calculator & SARIF/SOC 2 CI gate for OpenAPI 3.x & JSON Schema."
+description: "Free MIT deterministic breaking-change detector, SemVer calculator & SARIF CI gate for OpenAPI 3.x & JSON Schema."
 author: "SpecGate"
 branding:
   icon: "shield"
@@ -12,18 +12,14 @@ inputs:
   head_spec:
     description: "Path to the head (PR) OpenAPI/AsyncAPI/JSON Schema specification file."
     required: true
-  specgate_api_key:
-    description: "Optional SpecGate Starter/Team API key (sg_live_...) for cloud PR comments, sign-off overrides, and SOC 2 audit logging."
-    required: false
-    default: ""
   fail_on_breaking:
-    description: "Exit with code 1 when breaking contract changes are detected without sign-off."
+    description: "Exit with code 1 when breaking contract changes are detected."
     required: false
     default: "true"
 
 outputs:
   verdict:
-    description: "PASS, FAIL_BREAKING_CHANGE, or PASS_WITH_BREAKING_SIGNOFF"
+    description: "PASS or FAIL_BREAKING_CHANGE"
     value: ${{ steps.run_specgate.outputs.verdict }}
   recommended_semver_bump:
     description: "MAJOR, MINOR, PATCH, or NONE"
@@ -47,15 +43,16 @@ runs:
         REPORT_FILE="$(mktemp)"
         EXIT_CODE=0
         python3 "${{ github.action_path }}/specgate_engine.py" \
-          --base "$SPECGATE_BASE" \
-          --head "$SPECGATE_HEAD" \
-          --json-out "$REPORT_FILE" || EXIT_CODE=$?
-        VERDICT=$(python3 -c "import json; d=json.load(open('$REPORT_FILE')); print(d['verdict'])")
-        BUMP=$(python3 -c "import json; d=json.load(open('$REPORT_FILE')); print(d['recommended_semver_bump'])")
-        BREAKING=$(python3 -c "import json; d=json.load(open('$REPORT_FILE')); print(d['breaking_changes_count'])")
+          "$SPECGATE_BASE" \
+          "$SPECGATE_HEAD" \
+          --format json > "$REPORT_FILE" || EXIT_CODE=$?
+        VERDICT=$(python3 -c "import json,sys; d=json.load(open(sys.argv[1])); print(d['verdict'])" "$REPORT_FILE")
+        BUMP=$(python3 -c "import json,sys; d=json.load(open(sys.argv[1])); print(d['recommended_semver_bump'])" "$REPORT_FILE")
+        BREAKING=$(python3 -c "import json,sys; d=json.load(open(sys.argv[1])); print(d['breaking_changes_count'])" "$REPORT_FILE")
         echo "verdict=$VERDICT" >> "$GITHUB_OUTPUT"
         echo "recommended_semver_bump=$BUMP" >> "$GITHUB_OUTPUT"
         echo "breaking_changes_count=$BREAKING" >> "$GITHUB_OUTPUT"
+        rm -f "$REPORT_FILE"
         if [ "$SPECGATE_FAIL" = "true" ] && [ "$EXIT_CODE" -ne 0 ]; then
           exit "$EXIT_CODE"
         fi
