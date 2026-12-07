@@ -12,7 +12,7 @@
 
 [![SpecGate Live Edge Suite Preview](https://specgate.profalexandrezamboni.workers.dev/og-card.png)](https://specgate.profalexandrezamboni.workers.dev/?demo=specgate&utm_source=github_repo)
 
-**SpecGate** is a 100% deterministic (zero-LLM) GitHub Action and CLI that catches breaking changes in OpenAPI 3.x and JSON Schema specifications before merge, computes exact Semantic Versioning bumps (`MAJOR`, `MINOR`, `PATCH`), blocks unverified AI coding agent regressions (Claude Code, Cursor, Copilot, OpenAI Codex), and exports cryptographic **SOC 2 CC8.1 Change Management** audit trails.
+**SpecGate** is a 100% deterministic (zero-LLM) GitHub Action and CLI that catches breaking changes in OpenAPI 3.x and JSON Schema specifications before merge, computes exact Semantic Versioning bumps (`MAJOR`, `MINOR`, `PATCH`), blocks unverified AI coding agent regressions (Claude Code, Cursor, Copilot, OpenAI Codex), and exports native OASIS **SARIF v2.1.0** for GitHub Code Scanning.
 
 - **Zero-Click Live Auto-Demo (Runs Instantly in Browser):** https://specgate.profalexandrezamboni.workers.dev/?demo=specgate&utm_source=github_repo
 - **Official GitHub Marketplace Listing (`v1.2.0`, MIT):** https://github.com/marketplace/actions/specgate-openapi-json-schema-breaking-change-gate-semver-calculator
@@ -54,8 +54,8 @@ Browse the 3 deterministic tools (`specgate_openapi_diff`, `spfguard_analyze_spf
 | :--- | :--- | :--- | :--- | :--- |
 | **CI Cold Start** | ~8–25s (JVM) | <1s (Go) | Archived (`opticdev/optic` read-only) | **<0.5s CLI / <15ms Edge** |
 | **Exact SemVer Output** | Manual | Diff flags | Archived | **`MAJOR` / `MINOR` / `PATCH` + SVG Badge** |
-| **Auditable PR Sign-Off** | No | Custom/Paid | Discontinued (`useoptic.com` offline) | **Built-in Reviewer Override + Reason** |
-| **SOC 2 CC8.1 Export** | No | No native bundle | Discontinued | **SHA-256 Signed Bundle ($39/mo Team)** |
+| **OASIS SARIF v2.1.0 Export** | No | Separate flags | Discontinued | **Built-in Code Scanning Upload (MIT)** |
+| **Remote /mcp Server** | No | No | Discontinued | **100% Zero-Login Streamable HTTP `/mcp`** |
 
 ## Quick Start (GitHub Actions)
 
@@ -76,7 +76,6 @@ jobs:
           fail_on_breaking: "true"
 ```
 
-## Pricing & Plans (via Paddle Merchant of Record — 14-Day Unconditional Refund)
-- **Free ($0.00/mo):** Up to 2 repositories, standalone CLI & GitHub Action.
-- **Starter ($19.00/mo):** Up to 15 private/public repositories, automated PR comments & SemVer badges.
-- **Team ($39.00/mo):** Unlimited repositories, Breaking-Change Sign-Off overrides & SOC 2 CC8.1 Audit Trail export.
+## License & Availability
+- **100% Free & Open-Source (`$0.00` · MIT License):** Run the standalone CLI, GitHub Action, OASIS SARIF v2.1.0 exporter, and remote `/mcp` server freely with zero API keys and no repository caps.
+- **Paid Cloud Plans (Paused):** Hosted automation add-ons are currently paused so every public claim matches 100% verified runtime code.
