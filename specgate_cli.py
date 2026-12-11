@@ -22,7 +22,7 @@ def main() -> int:
     print(json.dumps(res, indent=2))
     gate_ok = res.get("runs", [{}])[0].get("properties", {}).get("gate_passed", True) if args.format == "sarif" else res.get("gate_passed", False)
     if not gate_ok:
-        print(f"\n[SpecGate] Breaking change detected! Need signed PR overrides or >2 repos? Upgrade ($19/mo Starter · $39/mo Team): https://specgate.profalexandrezamboni.workers.dev/#pricing", file=sys.stderr)
+        print(f"\n[SpecGate] Breaking change detected! Docs & Live Playground (100% Free MIT): https://specgate.profalexandrezamboni.workers.dev/", file=sys.stderr)
         return 1
     return 0
 
